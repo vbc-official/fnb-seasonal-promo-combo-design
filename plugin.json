@@ -1,0 +1,17 @@
+{
+  "name": "fnb-seasonal-promo-combo-design",
+  "displayName": "Thiết kế Combo theo mùa và chương trình khuyến mãi tăng khách giờ thấp điểm",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/fnb-seasonal-promo-combo-design",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thiết kế Combo theo mùa và chương trình khuyến mãi tăng khách giờ thấp điểm - Xây dựng chiến lược khuyến mãi thông minh trong ngành F&B: thiết kế các gói Combo | AI Skill F&B & Lưu trú",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill fnb-seasonal-promo-combo-design cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho fnb-seasonal-promo-combo-design"
+  ]
+}
